@@ -3,3 +3,5 @@ repositori untuk menyimpan hasil code
 -membuat layout web
 -membuat halaman web
 -membuat navigasi
+-membuat fungsi navbar
+-membuat halaman lain
