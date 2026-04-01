@@ -4,4 +4,6 @@ repositori untuk menyimpan hasil code
 -membuat halaman web
 -membuat navigasi
 -membuat fungsi navbar
--membuat halaman lain
+-membuat image logo di navbar
+=membuat background image
+-
